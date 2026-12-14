@@ -21,6 +21,7 @@ alias gco='git checkout'
 alias gp='git push'
 alias ggp='git push origin $(git branch --show-current)'
 alias gpf='git push -f origin $(git branch --show-current)'
+alias gf='git fetch'
 alias gl='git pull'
 alias ggl='git pull origin $(git branch --show-current)'
 alias gb='git branch'
@@ -138,8 +139,8 @@ git_branch() {
 PROMPT="%F{blue}%B[%D{%H:%M:%S}]%b%f %F{green}%B%~%b%f\$(git_branch) %# "
 
 # daisy
-export COMPOSE_FILE="docker-compose.next.yml"
-export COMPOSE_PROFILES="dashboards,redox" # If you're using redox/opensearch dashboards
+# export COMPOSE_FILE="docker-compose.next.yml"
+# export COMPOSE_PROFILES="dashboards,redox" # If you're using redox/opensearch dashboards
 
 # Completions - PUT THIS AT THE END OF YOUR .zshrc
 if type brew &>/dev/null; then
